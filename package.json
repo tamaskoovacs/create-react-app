@@ -5,13 +5,13 @@
     "docusaurus/website"
   ],
   "scripts": {
-    "build": "cd packages/react-scripts && node bin/react-scripts.js build",
-    "build:prod": "npm run build:prod -ws --if-present",
+    "build": "node init && cd packages/react-scripts && node bin/react-scripts.js build",
+    "build:prod": "node init && npm run build:prod -ws --if-present",
     "changelog": "lerna-changelog",
     "create-react-app": "node tasks/cra.js",
     "postinstall": "npm run build:prod",
     "publish": "tasks/publish.sh",
-    "start": "cd packages/react-scripts && node bin/react-scripts.js start",
+    "start": "node init && cd packages/react-scripts && node bin/react-scripts.js start",
     "screencast": "node tasks/screencast.js",
     "screencast:error": "svg-term --cast jyu19xGl88FQ3poMY8Hbmfw8y --out screencast-error.svg --window --at 12000 --no-cursor",
     "alex": "alex .",
